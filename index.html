@@ -209,7 +209,7 @@
     </div>
     <div>
       <label>Puerto WS</label>
-      <input id="cfg-port"  value="8000" type="number" />
+      <input id="cfg-port"  value="8884" type="number" />
     </div>
     <div>
       <label>Topic de comandos</label>
@@ -294,7 +294,7 @@
           onFailure: (err) => {
             log('Error: ' + err.errorMessage, 'err');
           },
-          useSSL: false,
+          useSSL: true,
         });
       }
     }
@@ -363,6 +363,10 @@
       if (btnById[cmd]) btnById[cmd].classList.remove('pressed');
     });
 
+    log('Interfaz lista. Configura y conecta al broker.', 'info');
+  </script>
+</body>
+</html>
     log('Interfaz lista. Configura y conecta al broker.', 'info');
   </script>
 </body>
